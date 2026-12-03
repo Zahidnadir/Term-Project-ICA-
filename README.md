@@ -11,6 +11,7 @@ How does the use of solar panels for household lighting differ across the 29 dis
 - **Overall Sindh Adoption:** Out of **37,106** surveyed households across **29 districts** in Sindh, **2,145 households (5.78%)** use solar energy as their main source of lighting. Grid electricity remains dominant at **85.20%** (31,614 households).
 - **Massive Rural–Urban Divide:** **10.20%** of rural households (1,867 of 18,302) rely on solar lighting compared to only **1.48%** of urban households (278 of 18,804)—a **6.9x higher adoption rate** in rural areas.
 - **Top vs. Bottom Districts:** Adoption is highest in **Thatta (18.25%)**, **Jamshoro (17.88%)**, **Jacobabad (17.83%)**, and **Ghotki (17.15%)**, while urban-heavy Karachi districts show the lowest rates (**Korangi 0.07%**, **Karachi Central 0.11%**, **Karachi South 0.11%**).
+- - **Predictive Model Performance:** A stratified 80/20 logistic regression model trained solely on `region` and `district` achieved **94.22% test accuracy** and a **0.810 ROC-AUC score**, demonstrating strong geographic predictability of household solar lighting adoption across Sindh.
 
 ## Repository Contents
 - `notebooks/sindh_solar_lighting_analysis.ipynb` — Complete Python analysis, cleaning, and visualization code.
