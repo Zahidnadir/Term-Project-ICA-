@@ -1,6 +1,6 @@
 # Final Report: Solar Panels in Sindh — A Rural-Urban and District-Wise Analysis of Household Lighting
 
-**Team:** [Group Number]  
+**Team:** 101488 - 7
 **Dataset:** PBS PSLM District-Level Survey 2019–20 (`sindh_solar_lighting_cleaned.csv`)  
 **Sample Size:** 37,106 households across 29 districts in Sindh  
 
