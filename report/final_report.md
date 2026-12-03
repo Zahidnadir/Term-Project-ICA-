@@ -25,6 +25,13 @@ We extracted Sindh records (`province == 'sindh'`) from `secf1.dta`, yielding **
    - **Top 5 Districts:** Thatta (**18.25%**, 182/997), Jamshoro (**17.88%**, 125/699), Jacobabad (**17.83%**, 181/1,015), Ghotki (**17.15%**, 253/1,475), and Sukkur (**11.33%**, 126/1,112).
    - **Bottom 5 Districts:** Korangi (**0.07%**, 1/1,361), Karachi Central (**0.11%**, 3/2,667), Karachi South (**0.11%**, 2/1,752), Karachi East (**0.43%**, 10/2,337), and Karachi Malir (**0.55%**, 7/1,268).
    - **Notable Intra-District Contrasts:** In Jamshoro (**25.05% rural** vs. **4.51% urban**) and Karachi West (**22.33% rural** vs. **0.15% urban**), solar lighting is concentrated almost entirely in rural pockets, whereas Thatta shows high adoption in both rural (**18.13%**) and urban (**18.78%**) areas.
+     ## Predictive modeling results
+To evaluate how strongly geography alone explains household solar lighting adoption, we trained an 80/20 stratified Logistic Regression model predicting `uses_solar` from `region` (urban/rural) and `district` (29 districts):
+
+- **Test Accuracy:** **94.22%** (evaluated on 7,422 held-out test households)
+- **ROC-AUC Score:** **0.810**
+- **Interpretation:** Because only 5.78% of households in the dataset use solar as their primary lighting source, raw accuracy closely mirrors the majority-class baseline (94.22%). However, the **0.810 ROC-AUC score** confirms that district and urban/rural location strongly distinguish solar-adopting households from non-solar households without needing household income or grid-outage variables.
+- **Model Limits:** The model estimates probability based solely on location and cannot capture household-level income, roof ownership, or backup solar usage.
 
 ## Recommendations (Prescriptive)
 - **What & Where:** Deploy targeted micro-solar home lighting subsidies in underserved rural districts that still have low solar uptake and high non-electric lighting reliance (such as rural **Larkana at 1.90%**, **Mirpur Khas at 3.23%**, and **Umerkot at 3.67%**).
